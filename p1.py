@@ -7,23 +7,15 @@ else:
 
 
 
-positive = []
-negative = []
-zero = []
 
-a1 = list(range(-25, 26))
+positive_list = []
+negative_list = []
 
-for i in a1:
-    if  i > 0:
-     positive.append(i)
-     elif i < 0:
-     negative.append(i)
-else:
-    zero.append(i)
+for i in range(-25, 26):
+    if i > 0:
+        positive_list.append(i)
+    elif i < 0:
+        negative_list.append(i)
 
-
-
-print("positive", positive)
-print ("negative", negative)
-print("zero", zero)
-
+print("Positive Numbers:", positive_list)
+print("Negative Numbers:", negative_list)
